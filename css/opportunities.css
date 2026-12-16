@@ -1,0 +1,7 @@
+/* Page-specific styles for opportunities. Shared tokens and layout are in shared.css. */
+#job-count{
+  margin-top:20px;
+  font-size:.9rem}
+.job:hover{
+  border-color:#a2b2d2}
+

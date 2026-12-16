@@ -1,0 +1,6 @@
+/* Page-specific styles for contact. Shared tokens and layout are in shared.css. */
+body[data-page=contact] .split{
+  align-items:start}
+body[data-page=contact] .form{
+  max-width:none}
+

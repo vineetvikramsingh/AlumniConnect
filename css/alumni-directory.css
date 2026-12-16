@@ -1,0 +1,6 @@
+/* Page-specific styles for alumni-directory. Shared tokens and layout are in shared.css. */
+#directory{
+  min-height:180px}
+#result-count{
+  font-size:.88rem}
+

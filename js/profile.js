@@ -1,0 +1,4 @@
+'use strict';
+const profileForm=document.querySelector('#profile-form'),savedProfile=AC.read('profile',{});
+for(const [key,value] of Object.entries(savedProfile)){const field=profileForm.elements.namedItem(key);if(field)field.value=value;}
+profileForm.addEventListener('submit',e=>{e.preventDefault();const values=Object.fromEntries(new FormData(profileForm));const merged={...savedProfile,...values,email:values.email.trim().toLowerCase(),role:savedProfile.role||'student'};const accounts=AC.read('accounts',{});if(savedProfile.email)delete accounts[merged.role+':'+savedProfile.email.toLowerCase()];accounts[merged.role+':'+merged.email]=merged;const ok=AC.write('accounts',accounts)&&AC.write('profile',merged);if(ok&&AC.read('session',null))AC.write('session',{role:merged.role,email:merged.email});AC.status(profileForm,ok?'Profile saved on this device.':'Local storage unavailable.');});

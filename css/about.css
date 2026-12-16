@@ -1,0 +1,4 @@
+/* Page-specific styles for about. Shared tokens and layout are in shared.css. */
+body[data-page=about] .page-hero h1{
+  max-width:740px}
+

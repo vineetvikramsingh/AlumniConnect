@@ -1,0 +1,19 @@
+/* Page-specific styles for student-register. Shared tokens and layout are in shared.css. */
+.auth-main .btn{
+  width:100%}
+.auth-main .text-link{
+  display:inline-block}
+.auth-aside{
+  border-bottom:4px solid var(--gold)}
+
+.auth-aside{
+  align-self:stretch}
+.auth-main form{
+  grid-template-columns:1fr 1fr}
+.auth-main form label:first-child,.auth-main form .check-field,.auth-main form .btn,.auth-main form .form-message{
+  grid-column:1/-1}
+@media(max-width:800px){
+  .auth-main form{
+  grid-template-columns:1fr}
+}
+

@@ -1,0 +1,11 @@
+/* Page-specific styles for community. Shared tokens and layout are in shared.css. */
+#community-posts .like[aria-pressed=true]{
+  color:#9b4e4e}
+.community-layout aside{
+  position:sticky;
+  top:100px}
+@media(max-width:950px){
+  .community-layout aside{
+  position:static}
+}
+

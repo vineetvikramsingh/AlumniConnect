@@ -1,0 +1,16 @@
+/* Page-specific styles for index. Shared tokens and layout are in shared.css. */
+/* Homepage uses editorial spacing and contrasting sections. */
+body[data-page=index] .section-head h2{
+  max-width:680px}
+body[data-page=index] #join .section-head{
+  max-width:800px}
+body[data-page=index] .hero .btn{
+  min-height:54px}
+
+/* Homepage art direction: an editorial image with restrained motion. */
+.hero-image{inset:0 0 0 37%;}.hero-image:after{background:linear-gradient(90deg,#101b35 0%,#101b35b8 19%,#101b3510 66%),linear-gradient(0deg,#101b3544,transparent 40%)}
+.hero-copy{max-width:650px;animation:hero-enter .85s cubic-bezier(.2,.75,.25,1) both;}.hero h1{font-size:clamp(3rem,5.6vw,5.4rem)}.network-card{z-index:2;}.hero-orbits{position:absolute;inset:0;pointer-events:none;}.orbit{position:absolute;display:grid;place-items:center;width:50px;height:50px;border:1px solid #ffffff90;border-radius:15px;background:#ffffffed;color:var(--blue);box-shadow:0 8px 30px #101b3540;animation:float 5.5s ease-in-out infinite;}.orbit-one{right:5%;top:17%}.orbit-two{right:23%;top:10%;animation-delay:-2s;}.orbit .icon{width:25px;height:25px;}.hero .dot{animation:pulse-ring 2.8s ease-out infinite;}
+@keyframes hero-enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}@keyframes pulse-ring{0%,100%{box-shadow:0 0 0 3px #c5a46d33}50%{box-shadow:0 0 0 8px #c5a46d12}}
+@media(max-width:950px){.hero-copy{max-width:70%}.hero-orbits{display:none}}
+@media(max-width:650px){.hero{display:block;padding:0;min-height:0;}.hero-image{position:relative;inset:auto;height:clamp(190px,62vw,330px);z-index:0;}.hero-image:after{background:linear-gradient(0deg,#101b35 0%,transparent 45%);}.hero-inner{display:block;margin-top:-22px;padding:0 0 28px;min-height:0;}.hero-copy{max-width:none;}.hero h1{font-size:clamp(2.45rem,10.4vw,3.8rem);}.hero .eyebrow{margin-bottom:14px}.hero p{margin-bottom:20px}.hero-note{margin-top:14px}.network-card{position:static;margin-top:22px;display:flex;animation:none;}.hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hero .actions .btn{min-width:0;font-size:.85rem;gap:4px}.hero .actions .icon{width:16px;}.hero-caption{display:none}}
+@media(max-width:360px){.hero .actions{grid-template-columns:1fr;}}

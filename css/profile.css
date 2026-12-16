@@ -1,0 +1,5 @@
+/* Page-specific styles for profile. Shared tokens and layout are in shared.css. */
+#profile-form{
+  margin-inline:auto;
+  max-width:720px}
+

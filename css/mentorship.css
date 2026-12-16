@@ -1,0 +1,4 @@
+/* Page-specific styles for mentorship. Shared tokens and layout are in shared.css. */
+body[data-page=mentorship] .mentor-split .btn{
+  display:none}
+
