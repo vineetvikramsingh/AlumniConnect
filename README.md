@@ -1,4 +1,4 @@
-# Alumni Connect — V2
+# Alumni Connect
 
 A responsive, university-themed, static HTML5/CSS3/vanilla JavaScript website. The existing 13 pages are retained and two role workspaces have been added.
 
